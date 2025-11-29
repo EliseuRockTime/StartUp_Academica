@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "815725232801",
+    "project_id": "startup-academica-29363",
+    "storage_bucket": "startup-academica-29363.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:815725232801:android:792adee899beb1d34e66e0",
+        "android_client_info": {
+          "package_name": "br.com.startupacademica"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4z_JvDqKXapbI1lypQVYsZAdmAxWBupc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

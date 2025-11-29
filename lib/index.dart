@@ -1,0 +1,47 @@
+// Export pages
+export '/home/criar_projeto_cliente/criar_projeto_cliente_widget.dart'
+    show CriarProjetoClienteWidget;
+export '/perfil_admin/time_suporte/time_suporte_widget.dart'
+    show TimeSuporteWidget;
+export '/perfil_admin/metricas_admin/metricas_admin_widget.dart'
+    show MetricasAdminWidget;
+export '/paginas/politica_privacidade/politica_privacidade_widget.dart'
+    show PoliticaPrivacidadeWidget;
+export '/paginas/termos_condicoes/termos_condicoes_widget.dart'
+    show TermosCondicoesWidget;
+export '/home/atualizar_projeto/atualizar_projeto_widget.dart'
+    show AtualizarProjetoWidget;
+export '/perfil_estudante/configuracoes_estudante/configuracoes_estudante_widget.dart'
+    show ConfiguracoesEstudanteWidget;
+export '/perfil_cliente/configuracoes_cliente/configuracoes_cliente_widget.dart'
+    show ConfiguracoesClienteWidget;
+export '/perfil_cliente/editar_perfil_cliente/editar_perfil_cliente_widget.dart'
+    show EditarPerfilClienteWidget;
+export '/perfil_estudante/home_page_estudante/home_page_estudante_widget.dart'
+    show HomePageEstudanteWidget;
+export '/perfil_cliente/redefinir_senha_cliente/redefinir_senha_cliente_widget.dart'
+    show RedefinirSenhaClienteWidget;
+export '/perfil_estudante/redefinir_senha_estudante/redefinir_senha_estudante_widget.dart'
+    show RedefinirSenhaEstudanteWidget;
+export '/home/visualizar_projeto/visualizar_projeto_widget.dart'
+    show VisualizarProjetoWidget;
+export '/paginas/suporte/suporte_widget.dart' show SuporteWidget;
+export '/telas_login_cadastro/login_cadastro/login_cadastro_widget.dart'
+    show LoginCadastroWidget;
+export '/telas_login_cadastro/esqueceu_senha/esqueceu_senha_widget.dart'
+    show EsqueceuSenhaWidget;
+export '/perfil_cliente/home_page_cliente/home_page_cliente_widget.dart'
+    show HomePageClienteWidget;
+export '/perfil_cliente/informacoes_cliente/informacoes_cliente_widget.dart'
+    show InformacoesClienteWidget;
+export '/perfil_cliente/perfil_cliente/perfil_cliente_widget.dart'
+    show PerfilClienteWidget;
+export '/perfil_estudante/informacoes_estudante/informacoes_estudante_widget.dart'
+    show InformacoesEstudanteWidget;
+export '/perfil_admin/home_page_admin/home_page_admin_widget.dart'
+    show HomePageAdminWidget;
+export '/telas_login_cadastro/tela_inicial/tela_inicial_widget.dart'
+    show TelaInicialWidget;
+export '/perfil_estudante/editar_perfil_estudante/editar_perfil_estudante_widget.dart'
+    show EditarPerfilEstudanteWidget;
+export '/perfil_estudante/perfil/perfil_widget.dart' show PerfilWidget;
